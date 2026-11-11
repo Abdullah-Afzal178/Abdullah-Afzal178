@@ -34,15 +34,6 @@ University of Engineering & Technology Lahore (UET) · 2023
 
 ---
 
-## 📌 Featured Projects
-
-
-- 🔗 [URL Shortener Service](#) — Java · Spring Boot · Redis · PostgreSQL
-- 🔗 [IP Geolocation API Clone](#) — Java · Spring Boot · MMDB · Docker
-- 🔗 [Auth Service Boilerplate](#) — Spring Security · JWT · PostgreSQL
-
----
-
 ## 📫 Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Abdullah%20Afzal-0A66C2?style=flat&logo=linkedin)](https://linkedin.com/in/abdullah-afzal)
