@@ -38,6 +38,7 @@ University of Engineering & Technology Lahore (UET) · 2023
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Abdullah%20Afzal-0A66C2?style=flat&logo=linkedin)](https://linkedin.com/in/abdullah-afzal)
 [![Email](https://img.shields.io/badge/Email-contact%40abdullahafzal.dev-EA4335?style=flat&logo=gmail)](mailto:abdullah1009458@gmail.com)
+[![CoderCard for @ABDULLAH AFZAL](https://coderlegion.com/codercard/ABDULLAH+AFZAL.svg)](https://coderlegion.com/user/ABDULLAH+AFZAL?ref=6604&utm_source=codercard&utm_medium=embed)
 
 ---
 
